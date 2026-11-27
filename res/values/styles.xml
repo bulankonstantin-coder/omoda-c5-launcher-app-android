@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#0C1421</item>
+        <item name="android:navigationBarColor">#0C1421</item>
+        <item name="android:windowBackground">#0C1421</item>
+        <item name="android:colorAccent">#66E0B6</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <string name="button_description">Показывает перемещаемую кнопку для открытия ваших приложений. Кнопка появляется после включения устройства. Служба не читает текст окон и не выполняет нажатия в других приложениях.</string>
+</resources>
